@@ -8,5 +8,5 @@
   * [Why Closure?](https://github.com/Code-with-Us/scope-and-closure/wiki/Scope-and-Closure-FAQ#what-is-scope)
   * [Partial Application & Currying](https://github.com/Code-with-Us/scope-and-closure/wiki/Scope-and-Closure-FAQ#what-is-scope)
 * [Scope vs Closure](https://github.com/Code-with-Us/scope-and-closure/wiki/Scope-and-Closure-FAQ#what-is-scope)
-* [Scope Chain vs Closure] (https://github.com/Code-with-Us/scope-and-closure/wiki/Scope-and-Closure-FAQ#what-is-scope)
-* [Creation & Activation Stages] (https://github.com/Code-with-Us/scope-and-closure/wiki/Scope-and-Closure-FAQ#what-is-scope)
+* [Scope Chain vs Closure](https://github.com/Code-with-Us/scope-and-closure/wiki/Scope-and-Closure-FAQ#what-is-scope)
+* [Creation & Activation Stages](https://github.com/Code-with-Us/scope-and-closure/wiki/Scope-and-Closure-FAQ#what-is-scope)
