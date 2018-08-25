@@ -1,12 +1,12 @@
-Scope
-Lexical Scope
-Static & Dynamic Scope
-Block Scope & Function Scope
-Execution Context
-Scope vs. Execution Context
-Closure
--Why Closure?
--Partial Application & Currying
-Scope vs Closure
-Scope Chain vs Closure
-Creation & Activation Stages 
+* [Scope](https://github.com/Code-with-Us/scope-and-closure/wiki/Scope-and-Closure-FAQ#what-is-scope)
+* [Lexical Scope](https://github.com/Code-with-Us/scope-and-closure/wiki/Scope-and-Closure-FAQ#what-is-scope)
+* [Static & Dynamic Scope](https://github.com/Code-with-Us/scope-and-closure/wiki/Scope-and-Closure-FAQ#what-is-scope)
+* [Block Scope & Function Scope](https://github.com/Code-with-Us/scope-and-closure/wiki/Scope-and-Closure-FAQ#what-is-scope)
+* [Execution Context](https://github.com/Code-with-Us/scope-and-closure/wiki/Scope-and-Closure-FAQ#what-is-scope)
+* [Scope vs. Execution Context](https://github.com/Code-with-Us/scope-and-closure/wiki/Scope-and-Closure-FAQ#what-is-scope)
+* [Closure](https://github.com/Code-with-Us/scope-and-closure/wiki/Scope-and-Closure-FAQ#what-is-scope)
+  * [Why Closure?](https://github.com/Code-with-Us/scope-and-closure/wiki/Scope-and-Closure-FAQ#what-is-scope)
+  * [Partial Application & Currying](https://github.com/Code-with-Us/scope-and-closure/wiki/Scope-and-Closure-FAQ#what-is-scope)
+* [Scope vs Closure](https://github.com/Code-with-Us/scope-and-closure/wiki/Scope-and-Closure-FAQ#what-is-scope)
+* [Scope Chain vs Closure] (https://github.com/Code-with-Us/scope-and-closure/wiki/Scope-and-Closure-FAQ#what-is-scope)
+* [Creation & Activation Stages] (https://github.com/Code-with-Us/scope-and-closure/wiki/Scope-and-Closure-FAQ#what-is-scope)
