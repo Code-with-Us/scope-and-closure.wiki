@@ -24,7 +24,7 @@ In static/lexical scoping, names refer to the local environment that they appear
 
 If function f invokes non-nested function g, then under lexical scoping, function g does not have access to f's local variables, while under dynamic scoping, function g does have access to f's local variables, because g is invoked during the invocation of f.
 
-## What are block scope and function scope and what is their relationship to one another?
+## What are block scope and function scope?
 
 ## What's the difference between scope and execution context?
 
