@@ -44,16 +44,6 @@ At any point in time, there can only be one execution context running. Browsers 
 
 **Scope is a property of a name/identifier and is fixed. Context is a property of a program and varies by position in the program.** Context can refer to either lexical context - a position in a program's code - or execution context - a point during runtime. 
 
-The execution context is the environment in which code is executed. That environment consists of all of the variables, functions, and objects that are at play during the execution of a piece of code. The execution context is built before any code executes and the order in which it is built is important. A lot of things happen while building an execution context, but let's focus on variable declaration and assignment and function declarations.
-
-When encountering a variable declaration-and-assignment like "let a = 2" the JavaScript engine **declares** a variable (if not previously declared in the current scope). This happens before execution begins. Later, during execution, when the engine encounters the variable again, it looks up the variable in scope and, if it's found, **assigns** a value to it.
-
-Functions are handled differently. When encountering a function declaration, the engine declares the function with its definition. This happens before code begins to execute.
-
-Together, these two phenomena are referred to as "**hoisting**."
-
-Execution contexts are private and are destroyed as soon as a function finishes executing. When you call a function, you create a new, private execution context. When the function finishes executing, that context is destroyed. When you call the function a second time, you create a new different execution context during the second execution. Then this second context is destroyed. And so on.
-
 ## What is closure?
 
 A closure is created when you define a function — not when you execute it. Then, every time you execute that function, its already-defined closure gives it access to all the function scopes available around it.
