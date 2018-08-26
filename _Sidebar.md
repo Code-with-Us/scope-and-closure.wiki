@@ -1,3 +1,4 @@
+### Scope & Closure FAQ
 * [Scope](https://github.com/Code-with-Us/scope-and-closure/wiki/Scope-and-Closure-FAQ#what-is-scope)
 * [Lexical Scope](https://github.com/Code-with-Us/scope-and-closure/wiki/Scope-and-Closure-FAQ#what-is-scope)
 * [Static & Dynamic Scope](https://github.com/Code-with-Us/scope-and-closure/wiki/Scope-and-Closure-FAQ#what-is-scope)
@@ -10,3 +11,5 @@
 * [Scope vs Closure](https://github.com/Code-with-Us/scope-and-closure/wiki/Scope-and-Closure-FAQ#what-is-scope)
 * [Scope Chain vs Closure](https://github.com/Code-with-Us/scope-and-closure/wiki/Scope-and-Closure-FAQ#what-is-scope)
 * [Creation & Activation Stages](https://github.com/Code-with-Us/scope-and-closure/wiki/Scope-and-Closure-FAQ#what-is-scope)
+
+### [Reading List](/reading-list.md)
